@@ -1,0 +1,24 @@
+{
+  "name": "dsh-effort-control",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Let the agent read and change the reasoning effort of its own session (off / low / high / max).",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

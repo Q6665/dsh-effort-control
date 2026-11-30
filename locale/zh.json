@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "推理档位控制",
+    "description": "让 Agent 读取并调整自己会话的推理档位（off / low / high / max），按项目难度自行升档或降档。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reasoning effort control",
+    "description": "Lets the agent read and change its own session's reasoning effort (off / low / high / max), raising or lowering it per project.",
+    "detail": "docs/DETAIL.md"
+  }
+}
